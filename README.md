@@ -41,6 +41,53 @@ result = agent.invoke({"messages": [{"role": "user", "content": "What is LangGra
 
 The agent created with `create_deep_agent` is compiled [LangGraph StateGraph](https://docs.langchain.com/oss/python/langgraph/overview), so it can be used with streaming, human-in-the-loop, memory, or Studio just like any LangGraph agent. See our [quickstarts repo](https://github.com/langchain-ai/deepagents-quickstarts) for more examples.
 
+## 📖 Examples
+
+We provide a comprehensive set of examples to help you learn DeepAgents from basic to advanced usage. All examples are located in the `examples/` directory.
+
+### Getting Started with Examples
+
+```bash
+# Navigate to the examples directory
+cd examples/
+
+# Copy environment template
+cp .env.example .env
+
+# Edit .env and add your OpenAI API key
+# OPENAI_API_KEY=your_api_key_here
+
+# Install dependencies
+uv venv
+source .venv/bin/activate  # or .venv\Scripts\activate on Windows
+uv pip install -e .
+
+# Run your first example
+python 01_basic_agent.py
+```
+
+### Example Progression
+
+The examples are organized in three difficulty levels:
+
+**🔰 Beginner Level (Examples 1-5)**
+- Basic agent creation and conversation
+- Tool calling and custom functions
+- File system operations
+- Multi-tool collaboration
+- Text search and processing
+
+**🔱 Intermediate Level (Examples 6-8)**
+- Task planning and TODO management
+- Sub-agents and task delegation
+- Parallel processing with multiple agents
+
+**🚀 Advanced Level (Examples 9-10)**
+- Complete research assistant application
+- Automated data processing pipeline
+
+For detailed documentation, see [examples/README.md](examples/README.md).
+
 ## Customizing Deep Agents
 
 There are several parameters you can pass to `create_deep_agent`.

@@ -1,0 +1,16 @@
+[project]
+name = "examples"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents>=0.3.1",
+    "dotenv>=0.9.9",
+    "langchain-core>=1.2.6",
+    "langchain-openai>=1.1.7",
+    "openai>=2.14.0",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple"
